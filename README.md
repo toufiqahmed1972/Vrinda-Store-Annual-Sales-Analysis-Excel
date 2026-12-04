@@ -40,5 +40,10 @@ Vrinda Store 2022 Sales Dataset containing:
 
 ---
 
+## Project Preview
+![Dashboard Overview](Vrinda_Store_analysis_dashboard.JPG)
+
+---
+
 ## Author
 Toufiq Ahmed
